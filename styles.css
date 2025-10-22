@@ -1,0 +1,43 @@
+.top-header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px;
+}
+.site-header{
+    max-width: 600px;
+}
+header{
+    background-color: rgb(243, 229, 112);
+    margin: auto;
+}
+.global-nav{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+.nav-link{
+    padding: 30px;
+
+}
+.wrapper{
+    max-width: 600px;
+    background-color: rgb(128, 80, 146);
+    margin: auto;
+    display: flex;
+}
+main{
+    padding: 10px;
+}
+.wrapper-link{
+    padding-top: 10px;
+}
+.side-bar{
+    background-color:rgb(229, 32, 137);
+    margin-right: 10px;
+}
+.hmm{
+    background-color: rgb(43, 43, 226);
+    padding: 20px;
+    margin-left: 20px;
+}
